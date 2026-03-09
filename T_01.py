@@ -37,3 +37,4 @@ driver.find_element(By.ID,"login-button").click()
 assert "inventory" in driver.current_url
 
 driver.quit()
+#test completed
